@@ -25,7 +25,7 @@ These documents remain accessible for future reference or potential revival afte
 ```
 docs/CURRENT/
 ├── VISION.md              # CivicBase mission (totalförsvar focus)
-├── 12-MONTH-ROADMAP.md    # Vinnova grant implementation plan
+├── 12-MONTH-ROADMAP.md    # Draft plan (not funded)
 └── ARCHITECTURE.md        # Technical architecture (CivicBase framing)
 ```
 
@@ -45,12 +45,12 @@ Only the framing and immediate use cases changed:
 ### Next Steps
 
 1. Review new VISION.md in docs/CURRENT/
-2. Read 12-MONTH-ROADMAP.md for grant implementation plan
+2. Read 12-MONTH-ROADMAP.md for the draft plan (not funded)
 3. Update local git config if needed:
    ```bash
    git remote set-url origin git@github.com:yourusername/CivicBase.git
    ```
-4. Submit Vinnova and MCF grant applications
+4. ~~Submit Vinnova and MCF grant applications~~ (never submitted; project on hold since December 2026)
 
 ### Original Vision Status
 

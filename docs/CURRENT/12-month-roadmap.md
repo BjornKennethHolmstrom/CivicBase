@@ -1,15 +1,17 @@
 # CivicBase 12-Month Roadmap
-## Vinnova Grant Implementation Plan (2.5M SEK)
+## Draft Plan (Not Funded)
 
-**Grant Period:** January 2026 - December 2026  
-**Budget:** 2,500,000 SEK  
-**Deliverable:** Production-ready CivicBase platform with TAK-405 integration and 72-hour offline resilience validation
+> **Status (December 2026):** This plan was written for a Vinnova application that was never submitted. It has no funding, none of it has been carried out, and the project is on hold. Dates, budgets and partners below are proposals only.
+
+**Proposed Period:** January 2026 - December 2026  
+**Proposed Budget:** 2,500,000 SEK  
+**Proposed Deliverable:** Production-ready CivicBase platform with TAK-405 integration and 72-hour offline resilience validation
 
 ---
 
 ## Month 1-2: Team Building & Architecture Finalization
 
-### Hiring (800K SEK allocation)
+### Hiring (800K SEK proposed)
 - [ ] **Distributed Systems Consultant** (4 months, P2P expertise)
   - libp2p architecture review and optimization
   - Offline reconciliation protocol design
@@ -211,7 +213,7 @@
 
 ---
 
-## Month 12: Documentation & Grant Completion
+## Month 12: Documentation & Completion
 
 ### Comprehensive Documentation
 - [ ] Developer documentation (API, SDK)
@@ -237,20 +239,20 @@
 - Public launch materials
 - Open source repository (GitHub)
 
-**Milestone:** Vinnova grant successfully completed, CivicBase v1.0 released
+**Milestone:** Plan completed, CivicBase v1.0 released
 
 ---
 
 ## Q1 2027: TAK-405 Alpha Launch & Expansion
 
 ### Post-Grant Activities
-- **TAK-405 Alpha Launch** (Region Stockholm funding)
+- **TAK-405 Alpha Launch** (would need funding, for example from Region Stockholm)
   - 500+ users on Stockholm public transit
   - Hearts currency in active circulation
   - Wellness interventions operational
   - Data collection for impact study
 
-- **MCF Skärgård Pilot** (parallel track)
+- **MCF Skärgård Pilot** (proposed)
   - Resource coordination testing
   - FRG/Hemvärn integration
   - Crisis simulation exercises
@@ -264,7 +266,7 @@
 
 ---
 
-## Budget Allocation (2.5M SEK)
+## Proposed Budget (2.5M SEK, not funded)
 
 | Category | Amount | Purpose |
 |----------|---------|---------|
@@ -278,26 +280,26 @@
 
 ---
 
-## Success Criteria
+## Success Criteria (Targets)
 
 ### Technical Success
-- ✅ P2P networking functional across 10+ nodes
-- ✅ 72-hour offline operation validated
-- ✅ Hearts transactions working offline
-- ✅ Security audit passed (no critical vulnerabilities)
-- ✅ Mesh networking operational under simulated disruption
+- [ ] P2P networking functional across 10+ nodes
+- [ ] 72-hour offline operation validated
+- [ ] Hearts transactions working offline
+- [ ] Security audit passed (no critical vulnerabilities)
+- [ ] Mesh networking operational under simulated disruption
 
 ### Pilot Success
-- ✅ 50 TAK-405 users onboarded successfully
-- ✅ Hearts currency circulating (100+ transactions/week)
-- ✅ User satisfaction >70% (pilot survey)
-- ✅ System uptime >99% during pilot
+- [ ] 50 TAK-405 users onboarded successfully
+- [ ] Hearts currency circulating (100+ transactions/week)
+- [ ] User satisfaction >70% (pilot survey)
+- [ ] System uptime >99% during pilot
 
 ### Platform Success
-- ✅ Reusable for DPOP, DiDiS, future applications
-- ✅ Municipal deployment guide validated
-- ✅ Open source community interest (100+ GitHub stars)
-- ✅ Follow-on funding secured (MCF or EU)
+- [ ] Reusable for DPOP, DiDiS, future applications
+- [ ] Municipal deployment guide validated
+- [ ] Open source community interest (100+ GitHub stars)
+- [ ] Follow-on funding secured (MCF or EU)
 
 ---
 
@@ -327,25 +329,25 @@
 
 ---
 
-## Alignment with Other Grants
+## Other Funding Ideas (Not Applied For)
 
-### MCF Skärgård Pilot (Parallel)
+### MCF Skärgård Pilot
 - **Focus:** Resource coordination, FRG integration
 - **Timeline:** Overlapping with Vinnova (months 7-12)
 - **Synergy:** Validates CivicBase in totalförsvar context
-- **Funding:** Separate MCF allocation
+- **Funding:** None. Would need separate MCF funding
 
 ### TAK-405 External Funding
 - **Focus:** Psychological resilience in public transit
 - **Timeline:** Q1 2027 alpha launch
 - **Synergy:** First production application on CivicBase
-- **Funding:** 80% external (MCF + EU)
+- **Funding:** None. The idea was 80% external (MCF + EU)
 
 ---
 
 ## Beyond 12 Months
 
-### Year 2 Vision (Pending Follow-On Funding)
+### Year 2 Vision (Would Need Funding)
 - **DPOP Integration:** Political organizing module
 - **DiDiS Identity Layer:** Privacy-preserving identity
 - **International Expansion:** EU municipality pilots
@@ -358,4 +360,4 @@
 
 ---
 
-*This roadmap prioritizes deliverables promised in Vinnova grant while maintaining flexibility for emerging opportunities (MCF, EU funding). Focus is production-ready platform, not research prototype.*
+*This draft prioritizes the deliverables proposed for a Vinnova application while maintaining flexibility for other opportunities (MCF, EU funding). Focus is production-ready platform, not research prototype.*

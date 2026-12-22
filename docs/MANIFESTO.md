@@ -160,9 +160,6 @@ Björn K. Holmström, Lead Architect
 bjorn.kenneth.holmstrom@gmail.com  
 globalgovernanceframeworks.org
 
-**Funding:**  
-Vinnova Concept Development (2.5M SEK, 12 months)  
-Myndigheten för civilt försvar (MCF) Pilot Program  
-Region Stockholm TAK-405 Integration
+**Funding:** None. Grant applications were drafted but never submitted.
 
-**Status:** Active development, accepting municipal pilots (2026)
+**Status:** On hold (December 2026)

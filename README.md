@@ -3,7 +3,7 @@
 
 [![License: AGPL v3](https://img.shields.io/badge/License-AGPL%20v3-blue.svg)](https://www.gnu.org/licenses/agpl-3.0)
 [![Node Version](https://img.shields.io/badge/node-%3E%3D20.0.0-brightgreen)](https://nodejs.org)
-[![Status](https://img.shields.io/badge/status-proof--of--concept-yellow)](https://github.com/yourusername/CivicBase)
+[![Status](https://img.shields.io/badge/status-on--hold-lightgrey)](https://github.com/yourusername/CivicBase)
 
 ---
 
@@ -16,13 +16,13 @@ researcher based in Upplands Väsby, Sweden.
 ### Organizational Status
 
 Global Governance Frameworks is currently a **research initiative**, not a 
-registered legal entity. We are seeking institutional partnerships with Swedish 
-municipalities and civil defense organizations before formalizing organizational 
-structure.
+registered legal entity.
 
-Upon securing funding and institutional backing, Global Governance Frameworks 
-will be established as a Swedish non-profit organization (ideell förening) 
+If funding and institutional backing are secured, Global Governance Frameworks 
+could be established as a Swedish non-profit organization (ideell förening) 
 focused on public infrastructure development.
+
+> **Funding status (December 2026):** CivicBase has no external funding. Applications to Vinnova and MCF were drafted but never submitted. The project is on hold.
 
 ## The Problem
 
@@ -40,14 +40,14 @@ focused on public infrastructure development.
 
 ## The Solution: CivicBase
 
-CivicBase is **peer-to-peer infrastructure** that enables Swedish municipalities to maintain critical services during infrastructure disruptions.
+CivicBase is a design for **peer-to-peer infrastructure** that would enable Swedish municipalities to maintain critical services during infrastructure disruptions.
 
-Built on **libp2p** (proven technology powering IPFS/Filecoin globally), CivicBase provides:
+Built on **libp2p** (proven technology powering IPFS/Filecoin globally), CivicBase is designed to provide:
 
 - **Offline-first operation** - Services continue via mesh networks when internet fails
 - **Data sovereignty** - All data stays in Sweden on Swedish devices
 - **No single point of failure** - Distributed architecture survives cable cuts
-- **Crisis-ready by design** - 72+ hour offline operation validated
+- **Crisis-ready by design** - 72+ hour offline operation is the goal (not yet built or tested)
 
 **This is infrastructure Sweden should have built in 2010—before becoming dependent on foreign clouds.**
 
@@ -55,23 +55,21 @@ Built on **libp2p** (proven technology powering IPFS/Filecoin globally), CivicBa
 
 ## Project Status
 
-**Phase:** Proof-of-concept development (Vinnova 12-month grant)  
-**Timeline:** January 2026 - December 2026  
-**Funding:** 2.5M SEK (Vinnova + MCF parallel track)  
-**Deliverable:** Production-ready platform with TAK-405 integration
+**Phase:** On hold, early prototype (December 2026)  
+**Funding:** None. Grant applications were drafted but never submitted  
 
-**Current capabilities:**
+**What the code contains:**
 - ✅ Database layer (SQLite, agent-centric schema)
 - ✅ Authentication & encryption (JWT, AES-256-GCM, PBKDF2)
-- ✅ Sync infrastructure (conflict resolution, vector clocks)
+- 🔄 Sync logic (last-write-wins between local databases; no network sync and no vector clocks yet)
 - ✅ Backup/restore (compressed, checksummed)
 - ✅ Event system, caching, monitoring
-- ✅ Comprehensive test coverage (12 integration test files)
-- 🔄 P2P networking (libp2p modernization in progress)
-- 🔄 Mesh networking (Bluetooth/Wi-Fi Direct fallback)
-- 🔄 Hearts currency (offline transactions)
+- ✅ Integration tests for the parts above
+- ❌ P2P networking (outdated libp2p code that does not run)
+- ❌ Mesh networking (planned, not started)
+- ❌ Hearts currency (planned, not started)
 
-**Next milestone:** 72-hour offline operation test (Q3 2026)
+**Known issue:** the server does not start from a clean install, because the P2P code imports libp2p packages that are missing from `package.json`.
 
 ---
 
@@ -121,7 +119,7 @@ Privacy-preserving identity verification without central databases. Agent-centri
 **Database:** SQLite (per-device, offline-first)  
 **P2P Networking:** libp2p (battle-tested, powers IPFS/Filecoin)  
 **Encryption:** AES-256-GCM (data), Ed25519 (signatures)  
-**Sync:** Vector clocks + last-write-wins conflict resolution  
+**Sync:** Last-write-wins conflict resolution (vector clocks planned)  
 **Testing:** Jest, Supertest (comprehensive integration tests)
 
 ### Why libp2p, Not Blockchain?
@@ -186,7 +184,7 @@ See [CONTRIBUTING.md](CONTRIBUTING.md) for detailed guidelines.
 
 - **[VISION.md](docs/CURRENT/VISION.md)** - CivicBase mission and strategic context
 - **[ARCHITECTURE.md](docs/CURRENT/ARCHITECTURE.md)** - Technical architecture and design decisions
-- **[12-MONTH-ROADMAP.md](docs/CURRENT/12-MONTH-ROADMAP.md)** - Vinnova grant implementation plan
+- **[12-MONTH-ROADMAP.md](docs/CURRENT/12-MONTH-ROADMAP.md)** - Unfunded draft plan, written for a grant application that was never submitted
 - **[MANIFESTO.md](MANIFESTO.md)** - Principles and commitments
 - **[CONTRIBUTING.md](CONTRIBUTING.md)** - How to contribute
 
@@ -222,33 +220,32 @@ CivicBase/
 
 ---
 
-## Grant Applications
+## Funding
 
-CivicBase is funded through multiple strategic grants:
+CivicBase has never received external funding. The following grant applications were drafted but never submitted:
 
-**Vinnova (2.5M SEK, 12 months):**
+**Vinnova (draft, 2.5M SEK over 12 months):**
 - Core platform development
 - Distributed systems consultant (800K)
 - Security audit (400K)
 - Municipal integration (300K)
 
-**MCF (Myndigheten för civilt försvar):**
+**MCF, Myndigheten för civilt försvar (draft):**
 - Skärgård pilot (resource coordination)
 - FRG/Hemvärn integration
 - Crisis simulation exercises
 
-**Region Stockholm (TAK-405):**
-- Transit wellness alpha launch (Q1 2027)
-- 80% external funding (MCF + EU)
-
-See grant applications in [docs/GRANTS/](docs/GRANTS/) for full details.
+**TAK-405 (idea):**
+- Transit wellness application, without funding or a launch date
 
 ---
 
 ## Roadmap
 
+A draft plan. None of it is funded or scheduled.
+
 ### Phase 1: Core Infrastructure (Months 1-4)
-- Distributed systems consultant hired
+- Hire a distributed systems consultant
 - libp2p P2P networking modernized
 - Offline data layer with conflict resolution
 - GDPR-compliant architecture
@@ -262,7 +259,7 @@ See grant applications in [docs/GRANTS/](docs/GRANTS/) for full details.
 - Professional security audit (400K SEK)
 - 72-hour offline operation test
 - Municipal deployment guides
-- TAK-405 alpha launch (Q1 2027)
+- TAK-405 alpha launch
 
 See [12-MONTH-ROADMAP.md](docs/CURRENT/12-MONTH-ROADMAP.md) for detailed timeline.
 
@@ -280,7 +277,6 @@ See [12-MONTH-ROADMAP.md](docs/CURRENT/12-MONTH-ROADMAP.md) for detailed timelin
 - **Cutting-edge P2P:** libp2p, offline-first architecture
 - **Meaningful work:** Building public infrastructure that saves lives
 - **Open source:** All code auditable, no proprietary lock-in
-- **Grant-funded:** Paid positions available (distributed systems consultant)
 
 ### For Sweden
 - **Digital sovereignty:** Break dependency on American tech giants
@@ -298,14 +294,14 @@ See [12-MONTH-ROADMAP.md](docs/CURRENT/12-MONTH-ROADMAP.md) for detailed timelin
 - Adversary attempts to impersonate users
 - Adversary intercepts sync traffic
 
-**Defense:**
+**Planned defense:**
 - End-to-end encryption (AES-256-GCM)
 - Agent-centric identity (Ed25519 signatures)
 - No central database to compromise
 - Offline reconciliation with cryptographic proofs
 
 **Security Audit:**
-Professional penetration testing scheduled for Month 10 (400K SEK budgeted).
+No security audit has been done or scheduled. Do not use CivicBase with real personal data.
 
 **Responsible Disclosure:**
 Security vulnerabilities should be reported privately to:  
@@ -354,7 +350,6 @@ See [CONTRIBUTING.md](CONTRIBUTING.md) for detailed guidelines.
 
 ## Community
 
-**Monthly Contributor Calls:** (During grant period)  
 **GitHub Discussions:** Architecture questions, feature proposals  
 **GitHub Issues:** Bug reports, specific tasks  
 **Email:** bjorn.kenneth.holmstrom@gmail.com
@@ -384,4 +379,4 @@ CivicBase is the answer: **resilient infrastructure for Swedish digital sovereig
 **Lead Architect:** Björn K. Holmström  
 **Contact:** bjorn.kenneth.holmstrom@gmail.com  
 **Website:** globalgovernanceframeworks.org  
-**Status:** Active development (Proof-of-concept, 2026)
+**Status:** On hold, unfunded prototype (December 2026)

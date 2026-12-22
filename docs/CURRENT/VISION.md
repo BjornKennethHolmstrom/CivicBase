@@ -3,6 +3,8 @@
 
 > *"November 2024's cable cuts in the Baltic Sea exposed a critical vulnerability: Swedish society is completely dependent on centralized internet infrastructure and American cloud services. When cables are severed, municipal services stop. CivicBase is the offline-first platform that changes this."*
 
+> **Funding status (December 2026):** CivicBase has no external funding. Applications to Vinnova and MCF were drafted but never submitted. The project is on hold.
+
 ## The Problem: Digital Sovereignty at Risk
 
 Sweden's digital infrastructure has three critical dependencies:
@@ -112,7 +114,7 @@ Privacy-preserving identity verification without central databases. Agent-centri
 - End-to-end encryption (AES-256-GCM)
 - No plaintext data in transit or at rest
 - Agent-centric identity (decentralized, not federated)
-- Regular security audits (funded in grant)
+- Regular security audits (planned, not funded)
 
 ## Strategic Context: Why Now?
 
@@ -131,11 +133,11 @@ Growing recognition that dependency on American tech platforms is strategic vuln
 ### G20 Inequality Report (November 2025)
 Recommends "valorizing unpaid care work" to strengthen social cohesion and resist destabilization. Hearts currency operationalizes this.
 
-## 12-Month Development Plan (Vinnova Funding)
+## Draft 12-Month Development Plan (Not Funded)
 
-**Budget:** 2.5M SEK  
-**Timeline:** January 2026 - December 2026  
-**Deliverable:** Production-ready CivicBase platform with TAK-405 proof-of-concept
+**Proposed budget:** 2.5M SEK  
+**Proposed timeline:** January 2026 - December 2026  
+**Proposed deliverable:** Production-ready CivicBase platform with TAK-405 proof-of-concept
 
 ### Phase 1 (Months 1-4): Core Infrastructure
 - libp2p P2P networking
@@ -154,7 +156,7 @@ Recommends "valorizing unpaid care work" to strengthen social cohesion and resis
 - Municipal deployment guides
 - Q1 2027: TAK-405 alpha launch
 
-**Parallel track:** MCF-funded skärgård pilot (resource coordination + FRG integration)
+**Possible parallel track:** skärgård pilot, if MCF funding were secured (resource coordination + FRG integration)
 
 ## Join the Effort
 
@@ -182,8 +184,8 @@ The technology enables both:
 - **Global:** Digital sovereignty for individuals (SharedSpheres vision)
 - **Local:** Crisis resilience for Swedish municipalities (CivicBase focus)
 
-We're starting with CivicBase because:
-1. **Funding alignment:** Vinnova + MCF grants available now
+We started with CivicBase because:
+1. **Funding possibilities:** Vinnova and MCF grants looked relevant (we never applied)
 2. **Concrete need:** November 2024 exposed vulnerability
 3. **Proof-of-concept:** Municipal pilots validate architecture
 4. **Strategic timing:** EU sovereignty push + MCF reorganization

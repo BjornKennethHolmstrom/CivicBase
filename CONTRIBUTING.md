@@ -8,10 +8,8 @@ This is not a typical open source project. We're building **crisis-ready public 
 
 ## Project Status
 
-**Current Phase:** Proof-of-concept development (Vinnova 12-month grant)  
-**Timeline:** January 2026 - December 2026  
-**Deliverable:** Production-ready platform with TAK-405 integration and 72-hour offline validation  
-**Budget:** 2.5M SEK (distributed systems consultant + development + security audit)
+**Current Phase:** On hold, early prototype (December 2026)  
+**Funding:** None. Grant applications were drafted but never submitted
 
 **This is infrastructure work.** We prioritize resilience over features, sovereignty over convenience, and crisis readiness over optimization.
 
@@ -114,7 +112,7 @@ test: add integration tests for 72-hour offline scenario
 refactor: extract conflict resolution to separate module
 ```
 
-**Why this matters:** We need clear change history for security audits and grant reporting.
+**Why this matters:** We need clear change history for future security audits.
 
 ---
 
@@ -302,9 +300,9 @@ Closes #123
 
 ---
 
-## Focus Areas (12-Month Grant)
+## Focus Areas (Draft 12-Month Plan)
 
-These are the priority areas aligned with our Vinnova grant deliverables:
+These are the priority areas from our draft plan. The plan is not funded or scheduled:
 
 ### Month 1-4: Core Infrastructure
 - [ ] **libp2p modernization** - Update to ESM, improve NAT traversal
@@ -342,10 +340,6 @@ Use GitHub Issues for:
 ### Security
 **Do NOT open public issues for security vulnerabilities.**  
 Email: bjorn.kenneth.holmstrom@gmail.com with subject "CivicBase Security"
-
-### Monthly Sync
-We hold monthly contributor calls during the grant period.  
-Join us to discuss progress, blockers, and priorities.
 
 ---
 
@@ -405,7 +399,6 @@ docs/
 
 Significant contributors will be:
 - Listed in CONTRIBUTORS.md
-- Mentioned in grant reports to Vinnova/MCF
 - Acknowledged in release notes
 - Invited to project presentations
 
@@ -424,7 +417,7 @@ Significant contributors will be:
 ## Questions?
 
 - **Technical:** Open a GitHub Discussion
-- **Grant-related:** Email bjorn.kenneth.holmstrom@gmail.com
+- **Funding:** Email bjorn.kenneth.holmstrom@gmail.com
 - **Security:** Email with subject "CivicBase Security"
 - **General:** Create an issue with `question` label
 
@@ -446,6 +439,6 @@ Thank you for helping build resilient infrastructure for Swedish digital soverei
 
 **Project:** CivicBase  
 **Organization:** Global Governance Frameworks  
-**Grant:** Vinnova 2.5M SEK (2026)  
+**Funding:** None  
 **License:** Open Source (see LICENSE.md)  
-**Status:** Active development
+**Status:** On hold
